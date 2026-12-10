@@ -1,0 +1,62 @@
+PROJECT SUBMISSION NOTES
+Supervised Machine Learning Using Scikit-Learn
+
+Project Title: Train/Test Split, Model Training and Evaluation
+Technology Used: Python, Pandas, Matplotlib, Seaborn, Scikit-Learn
+Platform: Google Colab
+Dataset: Iris Dataset
+
+1. AIM
+To develop a supervised machine learning model using Scikit-Learn and understand how to split datasets, train models, make predictions, and evaluate model performance.
+
+2. OBJECTIVES
+- Understand supervised machine learning.
+- Split the dataset into training and testing data.
+- Train a Random Forest classification model.
+- Predict results using the trained model.
+- Evaluate the model using accuracy, confusion matrix, and Mean Squared Error (MSE).
+
+3. TOOLS AND TECHNOLOGIES
+- Python
+- Google Colab
+- Pandas
+- Matplotlib
+- Seaborn
+- Scikit-Learn
+
+4. METHODOLOGY
+1. Load the Iris dataset.
+2. Explore the dataset.
+3. Divide the data into 80% training and 20% testing.
+4. Train the Random Forest model.
+5. Generate predictions using test data.
+6. Calculate accuracy.
+7. Generate a confusion matrix.
+8. Calculate Mean Squared Error.
+9. Visualize actual and predicted values.
+
+5. EVALUATION METRICS
+Accuracy: Measures the proportion of correct predictions.
+Confusion Matrix: Shows correct and incorrect classifications for each class.
+Mean Squared Error: Measures the average squared difference between actual and predicted encoded class labels.
+
+6. EXPECTED OUTCOME
+- Training and testing datasets are created.
+- A supervised machine learning model is trained.
+- Predictions are generated.
+- Model performance is evaluated.
+- Basic machine learning concepts are understood.
+
+7. RESULT
+The Random Forest classification model is trained and tested using the Iris dataset. Its performance is evaluated using accuracy, confusion matrix, classification report, and Mean Squared Error.
+
+8. CONCLUSION
+This project provides practical knowledge of supervised machine learning and model evaluation. It demonstrates how a model learns from training data and predicts outcomes using testing data.
+
+9. FUTURE ENHANCEMENT
+- Compare different machine learning algorithms.
+- Apply the model to real-world datasets.
+- Tune model parameters.
+- Develop a machine learning web application.
+
+Note: Run the Python program to obtain the actual metric values and output charts.
